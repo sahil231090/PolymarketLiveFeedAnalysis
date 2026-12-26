@@ -1,0 +1,6 @@
+websockets>=14.0
+pyarrow>=18.0
+duckdb>=1.1
+numpy>=2.0
+pandas>=2.2
+polars>=1.0
